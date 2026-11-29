@@ -1,0 +1,10 @@
+defect_type,stratum,mean,count
+inclusion,1,0.046,70
+inclusion,2,0.06,70
+inclusion,3,0.046,70
+patch,1,0.49,70
+patch,2,0.249,70
+patch,3,0.118,70
+scratch,1,0.658,70
+scratch,2,0.5,70
+scratch,3,0.304,70

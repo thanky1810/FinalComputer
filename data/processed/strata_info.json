@@ -1,0 +1,23 @@
+{
+  "mode": "per_type",
+  "cut_points": {
+    "inclusion": {
+      "cnr_q33": 1.6031215190887451,
+      "cnr_q67": 2.5379207134246826,
+      "n": 300
+    },
+    "patch": {
+      "cnr_q33": 1.9060049851735432,
+      "cnr_q67": 2.3778079350789385,
+      "n": 300
+    },
+    "scratch": {
+      "cnr_q33": 4.22694190343221,
+      "cnr_q67": 6.7587080001831055,
+      "n": 300
+    }
+  },
+  "seed": 0,
+  "dev_frac": 0.3,
+  "note": "Tầng 1=nhẹ (CNR cao), 2=trung bình, 3=nặng (CNR thấp). CNR đo bằng nhãn chuẩn, chỉ để phân tầng."
+}

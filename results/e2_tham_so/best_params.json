@@ -1,0 +1,12 @@
+{
+  "params": {
+    "sigma_b": 20.0,
+    "sigma_n": 10.0,
+    "sigma_s": 4.0,
+    "t_high": 2.5,
+    "t_low_ratio": 0.5,
+    "min_area": 5
+  },
+  "dev_iou_primary_grid": 0.33372241099666733,
+  "note": "Chọn sigma_s, t_high, sigma_b bằng lưới; sau đó khảo sát từng tham số còn lại lần lượt trên tập dev. Không dùng tập eval để chọn tham số."
+}

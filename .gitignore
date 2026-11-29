@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+.DS_Store
+.idea/
+.vscode/
+data/raw/*
+!data/raw/.gitkeep
+*.zip
+data/demo/raw/
+data/demo/processed/
+data/processed/images/
+data/processed/masks/
+results_demo/
